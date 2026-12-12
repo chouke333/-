@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">每日民法典</string>
+    <string name="widget_name">每日民法典</string>
+    <string name="widget_desc">每天为你推送一条民法典精选条款</string>
+    <string name="loading">加载中…</string>
+</resources>

@@ -1,0 +1,2 @@
+rootProject.name = "MinfadianWidget"
+include ":app"
